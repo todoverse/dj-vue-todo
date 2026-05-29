@@ -1,0 +1,6 @@
+Django==4.2.11
+Django REST framework==3.14.0
+django-cors-headers==4.3.1
+psycopg2-binary==2.9.9
+# SQLite 驱动 Python 内置，无需额外安装
+# 密码哈希用 Django 自带 auth 系统

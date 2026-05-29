@@ -1,0 +1,18 @@
+yarn run v1.22.22
+$ vite
+Re-optimizing dependencies because lockfile has changed
+
+  VITE v5.4.21  ready in 366 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+12:06:55 PM [vite] hmr update /src/style.css, /src/views/Todos.vue
+12:07:12 PM [vite] page reload src/api/auth.js
+12:07:32 PM [vite] hmr update /src/style.css, /src/views/Users.vue
+12:15:48 PM [vite] hmr update /src/style.css, /src/views/Users.vue
+12:16:05 PM [vite] hmr update /src/views/Users.vue, /src/style.css
+12:16:22 PM [vite] hmr update /src/views/Users.vue, /src/style.css
+12:16:34 PM [vite] hmr update /src/views/Users.vue, /src/style.css
+12:16:51 PM [vite] hmr update /src/views/Users.vue, /src/style.css
+12:17:03 PM [vite] hmr update /src/views/Users.vue, /src/style.css
+12:17:14 PM [vite] hmr update /src/views/Users.vue, /src/style.css

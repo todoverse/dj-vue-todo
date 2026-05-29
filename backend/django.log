@@ -1,0 +1,62 @@
+Watching for file changes with StatReloader
+[20/May/2026 12:17:46] "GET /api/auth/me/ HTTP/1.1" 200 103
+[20/May/2026 12:17:55] "POST /api/users/ HTTP/1.1" 201 157
+[20/May/2026 12:18:26] "GET /api/auth/me/ HTTP/1.1" 200 103
+[20/May/2026 12:18:28] "GET /api/users/?offset=0&limit=10 HTTP/1.1" 200 314
+[20/May/2026 12:18:45] "POST /api/users/ HTTP/1.1" 201 143
+[20/May/2026 12:18:46] "GET /api/users/?offset=0&limit=10 HTTP/1.1" 200 458
+[20/May/2026 12:19:26] "POST /api/auth/login/ HTTP/1.1" 200 272
+[20/May/2026 12:19:26] "GET /api/auth/me/ HTTP/1.1" 200 92
+[20/May/2026 12:19:28] "GET /api/todos/ HTTP/1.1" 200 2
+[20/May/2026 12:19:42] "POST /api/todos/ HTTP/1.1" 201 110
+[20/May/2026 12:19:42] "GET /api/todos/ HTTP/1.1" 200 173
+Bad Request: /api/todos/4/
+[20/May/2026 12:19:45] "PUT /api/todos/4/ HTTP/1.1" 400 38
+Bad Request: /api/todos/4/
+[20/May/2026 12:19:47] "PUT /api/todos/4/ HTTP/1.1" 400 38
+Bad Request: /api/todos/4/
+[20/May/2026 12:19:47] "PUT /api/todos/4/ HTTP/1.1" 400 38
+Bad Request: /api/todos/4/
+[20/May/2026 12:19:47] "PUT /api/todos/4/ HTTP/1.1" 400 38
+Bad Request: /api/todos/4/
+[20/May/2026 12:19:47] "PUT /api/todos/4/ HTTP/1.1" 400 38
+[20/May/2026 12:19:49] "GET /api/todos/ HTTP/1.1" 200 173
+Bad Request: /api/todos/4/
+[20/May/2026 12:19:51] "PUT /api/todos/4/ HTTP/1.1" 400 38
+[20/May/2026 12:19:58] "PUT /api/todos/4/ HTTP/1.1" 200 187
+[20/May/2026 12:19:58] "GET /api/todos/ HTTP/1.1" 200 189
+Bad Request: /api/todos/4/
+[20/May/2026 12:20:00] "PUT /api/todos/4/ HTTP/1.1" 400 38
+Bad Request: /api/todos/4/
+[20/May/2026 12:20:00] "PUT /api/todos/4/ HTTP/1.1" 400 38
+Bad Request: /api/todos/4/
+[20/May/2026 12:20:01] "PUT /api/todos/4/ HTTP/1.1" 400 38
+[20/May/2026 12:20:06] "POST /api/auth/login/ HTTP/1.1" 200 272
+[20/May/2026 12:20:06] "GET /api/auth/me/ HTTP/1.1" 200 103
+[20/May/2026 12:20:08] "GET /api/todos/ HTTP/1.1" 200 551
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:10] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:10] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:10] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:10] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:11] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:11] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:11] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:11] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:11] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:12] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:12] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:12] "PUT /api/todos/2/ HTTP/1.1" 400 38
+Bad Request: /api/todos/2/
+[20/May/2026 12:20:12] "PUT /api/todos/2/ HTTP/1.1" 400 38
